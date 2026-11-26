@@ -1,14 +1,14 @@
 ---
-title: "Iloilo-Style Roast Chicken Inasal"
-summary: "Spatchcocked roast chicken with a sour, aromatic calamansi and cane vinegar marinade, garlic, ginger, lemongrass, and annatto oil."
+title: "Iloilo-Style Charcoal-Grilled Chicken Inasal"
+summary: "Spatchcocked charcoal-grilled chicken with a sour, aromatic calamansi and cane vinegar marinade, garlic, ginger, lemongrass, and annatto oil."
 date: 2026-11-25T18:25:52-08:00
-draft: false
-time: "45–55 minutes, plus 12–24 hours dry brining and 2–4 hours marinating"
-tags: ["Dinner", "Entree", "Meat", "Chicken", "Special Occasion", "Dry Brine", "Roasting"]
+draft: true
+time: "35–50 minutes, plus 12–24 hours dry brining and 2–4 hours marinating"
+tags: ["Dinner", "Entree", "Meat", "Chicken", "Special Occasion", "Dry Brine", "Grill"]
 featured_image:
 ---
 
-# Iloilo-Style Roast Chicken Inasal
+# Iloilo-Style Charcoal-Grilled Chicken Inasal
 
 **Serves:** 3–4, alongside other dishes  
 **Prep:** 30 minutes, plus 12–24 hours dry brining and 2–4 hours marinating  
@@ -16,7 +16,7 @@ featured_image:
 
 A Thanksgiving-friendly take on Filipino chicken inasal, leaning toward the sour, aromatic flavors associated with Iloilo rather than the sweeter Bacolod profile. Calamansi and cane vinegar lead, supported by generous garlic, ginger, and lemongrass. Annatto oil provides the characteristic color and aroma.
 
-Spatchcocking the chicken allows the legs to cook more thoroughly without overcooking the breast, while uncovered refrigeration produces nicely browned, crisp skin.
+Spatchcocking the chicken allows the legs to cook more thoroughly without overcooking the breast. A two-zone charcoal fire provides gentle indirect cooking followed by a brief direct-heat finish for crisp skin and a little char.
 
 ## Ingredients
 
@@ -53,6 +53,11 @@ Spatchcocking the chicken allows the legs to cook more thoroughly without overco
 - Pinch of sugar, optional
 - Additional calamansi to taste
 
+### Charcoal grill
+
+- Charcoal briquettes or lump charcoal
+- Optional: 1 small chunk of mild smoking wood
+
 ## Method
 
 ### 1. Spatchcock and dry-brine the chicken
@@ -85,48 +90,77 @@ Do not allow the seeds or garlic (if using) to burn.
 
 Remove from heat and allow to infuse for another 10 minutes. Strain out the seeds and garlic, then season with a small pinch of salt.
 
-Reserve approximately 1½ tablespoons of the annatto oil for brushing the chicken during roasting. Keep the remainder for serving.
+Divide the oil into two portions:
 
-### 4. Roast the chicken
+- Approximately 1½ tablespoons for basting during grilling.
+- The remainder for finishing and serving.
 
-Preheat the oven to 425°F.
+Keep the serving portion separate from the basting oil to avoid cross-contamination.
 
-Remove the chicken from the refrigerator while the oven heats. If any aromatic paste has escaped onto the exterior skin, gently wipe it away with a paper towel.
+### 4. Prepare the charcoal grill
 
-Arrange the chicken skin-side up on a wire rack over a rimmed baking sheet. Position the breasts toward the center of the pan and the legs toward the edges.
+Set up the kettle for two-zone cooking, banking the charcoal on one side and leaving the other side empty.
+
+Position a drip pan under the indirect cooking area if practical.
+
+Preheat the grill to approximately 350–375°F at the cooking grate. Adjust the vents to maintain a steady temperature.
+
+If using smoking wood, add one small chunk to the charcoal. Avoid heavy smoke; the goal is a subtle charcoal character rather than a heavily smoked chicken.
+
+Arrange the cooking grate so the chicken can sit over the indirect zone with its legs pointing toward the coals and breasts toward the cooler side.
+
+### 5. Grill the chicken indirectly
+
+Remove the chicken from the refrigerator while the grill heats.
+
+If any aromatic paste has escaped onto the exterior skin, gently wipe it away with a paper towel.
 
 Brush the skin lightly with annatto oil.
 
-Roast until the skin is deeply golden and crisp and the meat reaches the desired internal temperature, approximately 35–50 minutes depending on the chicken and oven.
+Place the chicken skin-side up on the indirect side of the grill. Close the lid, positioning the top vent over the chicken, opposite the charcoal.
 
-Start checking temperatures around 30 minutes:
+Cook for approximately 30–40 minutes, maintaining 350–375°F.
+
+Brush lightly with annatto oil every 10–15 minutes, keeping the lid closed between applications.
+
+Start checking internal temperatures around 30 minutes:
 
 - Breast: 150°F, held for at least 3 minutes, or 165°F for the USDA instantaneous-temperature recommendation.
 - Thighs: 170–180°F for tender, properly rendered dark meat.
 
-Insert the thermometer into the thickest part of the breast and thigh without touching bone.
+The chicken should be approaching its target temperatures before moving to direct heat.
 
-Avoid routinely basting with pan juices. If the skin needs additional color or looks dry, brush lightly with reserved annatto oil.
+### 6. Finish over direct heat
 
-If the skin browns too quickly before the meat is ready, loosely tent the affected areas with foil.
+Once the chicken is nearly done, carefully move it over the charcoal.
 
-### 5. Rest and serve
+Place it skin-side down and grill for approximately 1–3 minutes, watching continuously for flare-ups.
+
+The goal is deeply golden, crisp skin with a little charcoal char, not extensive blackening.
+
+If flames develop, immediately move the chicken back to indirect heat. Don't leave it over active flames.
+
+If necessary, return it to the indirect zone to finish cooking. Verify that the breast reaches at least 150°F with a three-minute hold, or 165°F instantaneously, and that the thighs reach approximately 175–180°F.
+
+### 7. Rest and serve
 
 Transfer the chicken to a cutting board and rest for 10–15 minutes before carving.
 
+Brush lightly with the reserved, uncontaminated annatto oil.
+
 Meanwhile, combine the sawsawan ingredients in a small bowl. Adjust the calamansi and vinegar to taste; the sauce should be distinctly sour and savory.
 
-Carve the chicken into portions and arrange on a platter. Brush lightly with additional annatto oil if desired.
-
-Serve with sawsawan on the side, allowing everyone to adjust the acidity to their preference.
+Carve the chicken into portions and arrange on a platter. Serve with sawsawan on the side, allowing everyone to adjust the acidity to their preference.
 
 ## Notes
 
 - **Acidity:** Calamansi and vinegar are intentionally prominent. The small amount of sugar is only there to round out the sharp edges, not make the chicken sweet.
 - **Annatto:** Annatto seeds are preferable to powder here because infusing the oil gives a cleaner flavor and more even color.
 - **Skin:** Keeping the exterior dry is important. Avoid putting wet marinade on the skin or basting with watery pan drippings.
+- **Charcoal:** The goal is a moderate, steady charcoal fire with a little smoke. Too much wood smoke will compete with the lemongrass and calamansi.
+- **Flare-ups:** Chicken fat can drip onto the charcoal and produce flames. Keep the lid handy and move the chicken back to indirect heat whenever necessary.
 - **Backbone:** Save the backbone for a quick jus or stock. It can be roasted alongside the chicken and simmered with aromatics for a simple accompaniment, although the sawsawan is the more traditional pairing.
-- **Make-ahead:** The dry brine can be done the day before. Prepare the aromatic paste and apply it a few hours before roasting. The sawsawan can also be prepared ahead.
+- **Make-ahead:** The dry brine can be done the day before. Prepare the aromatic paste and apply it a few hours before grilling. The sawsawan can also be prepared ahead.
 
 ## References
 
