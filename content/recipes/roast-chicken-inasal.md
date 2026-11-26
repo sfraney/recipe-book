@@ -2,7 +2,7 @@
 title: "Iloilo-Style Charcoal-Grilled Chicken Inasal"
 summary: "Spatchcocked charcoal-grilled chicken with a sour, aromatic calamansi and cane vinegar marinade, garlic, ginger, lemongrass, and annatto oil."
 date: 2026-11-25T18:25:52-08:00
-draft: true
+draft: false
 time: "35–50 minutes, plus 12–24 hours dry brining and 2–4 hours marinating"
 tags: ["Dinner", "Entree", "Meat", "Chicken", "Special Occasion", "Dry Brine", "Grill"]
 featured_image:
